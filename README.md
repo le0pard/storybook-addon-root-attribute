@@ -110,10 +110,25 @@ Tooltip and panel will not sync about change attribute.
 
 ## Configuration
 
+Set `parameters.rootAttribute.title` in `.storybook/preview.js` to rename the panel tab for all stories. You can override it on individual stories. If the title is missing, blank, or not a string, the tab displays `Root attribute`.
+
+```js
+// .storybook/preview.js
+export default {
+  parameters: {
+    rootAttribute: {
+      title: "Theme",
+      // Keep your existing defaultState and states here.
+    }
+  }
+};
+```
+
 Configuration params for `rootAttribute` parameter:
 
 | **Name**     | _Default_ | _Variants_                                                                                          | **Description**                                                                                                         |
 |--------------|-----------|-----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
+| title        | 'Root attribute' | non-blank string | Panel tab title |
 | root         | 'html'    | 'html', 'body', or first element returned by 'document.querySelector(), or if none found -- 'html'' | Root node, which attribute will changed by addon                                                                        |
 | attribute    | 'class'   | any valid attribute name                                                                            | Attribute name                                                                                                          |
 | defaultState | {}        | should contain `name` and `value`                                                                   | Default state for attribute. Value `nil` will remove attribute from root                                                |

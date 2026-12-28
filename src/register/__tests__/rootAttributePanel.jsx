@@ -2,9 +2,9 @@ import React from 'react';
 import {render, screen, act} from '@testing-library/react';
 import '@testing-library/jest-dom'; // Gives us matchers like .toBeInTheDocument()
 
-// Mock Storybook's new internal theming engine
+// Mock Storybook's theming engine
 // We make styled(Component) simply return the base Component directly
-jest.mock('storybook/internal/theming', function() {
+jest.mock('storybook/theming', function() {
   return {
     styled: function(Component) {
       return function() {

@@ -1,7 +1,12 @@
 import React from 'react';
 import RootAttributePanel from './rootAttributePanel';
-import {addons, types} from 'storybook/manager-api';
+import {addons, types, useParameter} from 'storybook/manager-api';
 import {ADDON_ID, PANEL_ID, PARAM_KEY} from './constants';
+
+const PanelTitle = () => {
+  const title = useParameter(PARAM_KEY)?.title;
+  return typeof title === 'string' && title.trim() ? title : 'Root attribute';
+};
 
 export const register = () => {
   addons.register(ADDON_ID, (api) => {
@@ -23,7 +28,7 @@ export const register = () => {
 
     addons.add(PANEL_ID, {
       type: types.PANEL,
-      title: 'Root attribute',
+      title: PanelTitle,
       render: ({active}) => (
         <RootAttributePanel key={PANEL_ID} api={api} active={active} />
       )

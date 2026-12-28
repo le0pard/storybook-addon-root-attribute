@@ -2,7 +2,7 @@ import React from 'react';
 import _merge from 'lodash/merge';
 import _uniq from 'lodash/uniq';
 import {EVENTS, PARAM_KEY} from './constants';
-import {styled} from 'storybook/internal/theming';
+import {styled} from 'storybook/theming';
 import {STORY_RENDERED} from 'storybook/internal/core-events';
 import {
   Button,
