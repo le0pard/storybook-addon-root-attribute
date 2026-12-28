@@ -23,7 +23,7 @@ const rollupOptions = {
     'storybook/preview-api',
     'storybook/internal/components',
     'storybook/internal/core-events',
-    'storybook/internal/theming',
+    'storybook/theming',
     '@storybook/icons'
   ],
   context: 'this'
