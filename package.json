@@ -1,6 +1,6 @@
 {
   "name": "storybook-addon-root-attribute",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "type": "module",
   "description": "Storybook Addon Root Attribute to switch html or body attribute at runtime for your story",
   "main": "index.js",
